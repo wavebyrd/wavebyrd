@@ -39,7 +39,7 @@ OpenVariance and Form4Clean are MIT licensed. Both run locally, use only free pu
 
 ### Open source contributions
 
-171 pull requests merged into 54 public repositories outside my account, as of December 23, 2026 ([search](https://github.com/search?q=author%3Awavebyrd+is%3Apr+is%3Amerged+is%3Apublic+-user%3Awavebyrd&type=pullrequests)). 
+172 pull requests merged into 54 public repositories outside my account, as of December 24, 2026 ([search](https://github.com/search?q=author%3Awavebyrd+is%3Apr+is%3Amerged+is%3Apublic+-user%3Awavebyrd&type=pullrequests)). 
 | Project | Fix | What was wrong |
 | --- | --- | --- |
 | [yfinance](https://github.com/ranaroussi/yfinance/pull/2718) | Make `download()` thread-safe | Concurrent calls shared module-level result dicts, so one thread could overwrite another's data and return a corrupted DataFrame. Added a lock and a two-thread test. |
